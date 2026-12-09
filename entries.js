@@ -4458,5 +4458,22 @@ window.DAILY_ENTRIES = [
     "verseReference": "马太福音第2章",
     "verseSearch": "Matthew 2",
     "verseVersion": "CUVMPS"
+  },
+  {
+    "date": "2026-01-01",
+    "title": "以马内利-神与我们同在",
+    "titleEn": "Immanuel — God With Us",
+    "verseReference": "马太福音第1章",
+    "verseSearch": "Matthew 1",
+    "verseVersion": "CUVMPS",
+    "reflection": [
+      "马太福音第1章首先记载耶稣基督的家谱，从亚伯拉罕、大卫一直追溯到耶稣，显明耶稣是神所应许的弥赛亚，是亚伯拉罕的后裔、大卫的子孙。家谱中既有信心的先祖，也有经历软弱和失败的人，甚至包括外邦女子。这让我们看见，神的救赎计划跨越世代，也不受人的背景和过去所限制。耶稣的降生应验了先知的预言，祂被称为“以马内利”，意思是神与我们同在。",
+      "神是信实的，祂所应许的必定成就，即使事情的发展超出我们的理解，祂仍然在掌管一切。约瑟面对意想不到的处境，没有凭自己的判断行事，而是顺服天使的指示，勇敢地承担神所托付的责任。这也激励我们，在人生面对不确定性和挑战时，学习信靠神的带领，凭信心顺服祂的话语。更重要的是，耶稣降生不仅是一个历史事件，更是神主动进入人类生命、带来救赎的恩典。无论我们经历怎样的环境，都可以确信：神没有离开我们，祂一直与我们同在。"
+    ],
+    "reflectionEn": [
+      "Matthew chapter 1 begins with the genealogy of Jesus Christ, tracing the line from Abraham and David all the way to Jesus, showing that Jesus is the Messiah promised by God, the descendant of Abraham and the Son of David. In this genealogy there are ancestors of faith, people who experienced weakness and failure, and even Gentile women. This lets us see that God's plan of redemption spans the generations and is not limited by a person's background or past. The birth of Jesus fulfilled the prophecy of the prophet: He is called \"Immanuel,\" which means \"God with us.\"",
+      "God is faithful, and what He has promised will surely come to pass. Even when events unfold beyond our understanding, He is still in control of all things. Facing an unexpected situation, Joseph did not act on his own judgment, but obeyed the angel's instruction and courageously took up the responsibility God entrusted to him. This also encourages us, when we face uncertainty and challenges in life, to learn to trust God's leading and obey His word by faith. More importantly, the birth of Jesus is not only a historical event, but the grace of God taking the initiative to enter human life and bring redemption. Whatever circumstances we go through, we can be certain of this: God has not left us; He is always with us."
+    ],
+    "prayer": ""
   }
 ];
