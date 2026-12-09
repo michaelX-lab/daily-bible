@@ -39,6 +39,10 @@
       dayCount: function (count) { return count + " 天"; },
       empty: "还没有内容，第一篇很快就来。",
       readPage: "阅读今天这一页",
+      readAloud: "🔊 朗读这一页",
+      stopReading: "⏹ 停止朗读",
+      musicLabel: "背景音乐 · Suno《The LORD Is My Shepherd》",
+      readingNow: "正在朗读…",
       originalVerse: "原文经文 ↗",
       notFoundTitle: "找不到这一天",
       notFoundCopy: "这一页还没有建立。",
@@ -87,6 +91,10 @@
       dayCount: function (count) { return count + (count === 1 ? " day" : " days"); },
       empty: "Nothing here yet — the first entry is coming soon.",
       readPage: "Read this day",
+      readAloud: "🔊 Read aloud",
+      stopReading: "⏹ Stop reading",
+      musicLabel: "Background music · Suno “The LORD Is My Shepherd”",
+      readingNow: "Reading aloud…",
       originalVerse: "Read the passage ↗",
       notFoundTitle: "This day isn't here yet",
       notFoundCopy: "This page hasn't been created yet.",
@@ -303,6 +311,7 @@
       '    <p class="excerpt">' + escapeHtml(excerpt(latest)) + "</p>",
       '    <div class="card-actions">',
       '      <a class="button" href="#/' + escapeHtml(latest.date) + '">' + s.readPage + "</a>",
+      '      <button type="button" class="button button-secondary" data-read-date="' + escapeHtml(latest.date) + '">' + s.readAloud + "</button>",
       '      <a class="text-link" href="' + verseUrl(latest) + '" target="_blank" rel="noopener">' + s.originalVerse + "</a>",
       "    </div>",
       "  </article>",
@@ -342,8 +351,8 @@
       "  <h1>" + s.heroTitle + "</h1>",
       '  <p class="hero-copy">' + s.heroCopy + "</p>",
       "</section>",
-      indexSection,
-      latestCard
+      latestCard,
+      indexSection
     ].join("");
 
     var queryInput = document.getElementById("index-query");
@@ -403,6 +412,7 @@
       "    <div><span>" + s.todayVerse + "</span><strong>" + escapeHtml(entryVerseReference(entry)) + "</strong></div>",
       '    <a class="button" href="' + verseUrl(entry) + '" target="_blank" rel="noopener">' + s.readOriginal + "</a>",
       "  </section>",
+      '  <div class="read-bar"><button type="button" class="button" data-read-date="' + escapeHtml(entry.date) + '">' + s.readAloud + "</button></div>",
       '  <section class="reflection"><h2>' + s.myReflection + "</h2>" + reflection + "</section>",
       prayer,
       '  <nav class="day-nav" aria-label="' + s.navLabel + '">',
@@ -412,6 +422,72 @@
       "</article>"
     ].join("");
   }
+
+  // ---- Read aloud with Suno background music ----
+  var SUNO_BACKGROUND_ID = "33a0bab5-f05d-41d0-b247-01b3f1a4e78d"; // Psalm 23, Michael's Suno
+  var readingDate = null;
+
+  function stopReading() {
+    readingDate = null;
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    var bar = document.getElementById("music-bar");
+    if (bar) bar.remove();
+    document.querySelectorAll("[data-read-date]").forEach(function (button) {
+      button.textContent = t().readAloud;
+      button.removeAttribute("aria-pressed");
+    });
+  }
+
+  function startBackgroundMusic() {
+    var old = document.getElementById("music-bar");
+    if (old) old.remove();
+    var bar = document.createElement("div");
+    bar.id = "music-bar";
+    bar.className = "music-bar";
+    bar.innerHTML =
+      '<div class="music-bar-head"><span>' + escapeHtml(t().musicLabel) + "</span>" +
+      '<button type="button" class="music-stop" id="music-stop">' + escapeHtml(t().stopReading) + "</button></div>" +
+      '<iframe src="https://suno.com/embed/' + SUNO_BACKGROUND_ID + '?autoplay=1" ' +
+      'title="Suno background music — The LORD Is My Shepherd" allow="autoplay; encrypted-media" loading="eager"></iframe>';
+    document.body.appendChild(bar);
+    document.getElementById("music-stop").addEventListener("click", stopReading);
+  }
+
+  function readEntry(date) {
+    if (readingDate === date) { stopReading(); return; }
+    var entry = entries.find(function (item) { return item.date === date; });
+    if (!entry || !("speechSynthesis" in window)) return;
+    stopReading();
+    readingDate = date;
+    startBackgroundMusic();
+    document.querySelectorAll("[data-read-date]").forEach(function (button) {
+      if (button.getAttribute("data-read-date") === date) {
+        button.textContent = t().stopReading;
+        button.setAttribute("aria-pressed", "true");
+      }
+    });
+    var prayerText = isEnglish() ? (entry.prayerEn || "") : (entry.prayer || "");
+    var parts = [entryTitle(entry), entryVerseReference(entry)]
+      .concat(entryReflection(entry));
+    if (prayerText) parts.push(prayerText);
+    var utterance = new SpeechSynthesisUtterance(parts.join("\n\n"));
+    utterance.lang = isEnglish() ? "en-US" : "zh-CN";
+    utterance.rate = 0.95;
+    var voices = window.speechSynthesis.getVoices();
+    var match = voices.find(function (voice) {
+      return voice.lang && voice.lang.toLowerCase().indexOf(isEnglish() ? "en" : "zh") === 0;
+    });
+    if (match) utterance.voice = match;
+    utterance.onend = function () { if (readingDate === date) stopReading(); };
+    utterance.onerror = function () { if (readingDate === date) stopReading(); };
+    window.speechSynthesis.speak(utterance);
+  }
+
+  document.addEventListener("click", function (event) {
+    var button = event.target.closest ? event.target.closest("[data-read-date]") : null;
+    if (button) readEntry(button.getAttribute("data-read-date"));
+  });
+
 
   function render(preserveScroll) {
     var scrollY = window.scrollY;
@@ -479,6 +555,6 @@
   setTheme(savedTheme);
   setLanguage(language, false);
 
-  window.addEventListener("hashchange", function () { render(false); });
+  window.addEventListener("hashchange", function () { stopReading(); render(false); });
   render(false);
 })();
