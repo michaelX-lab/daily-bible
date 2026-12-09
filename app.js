@@ -23,6 +23,19 @@
       heroCopy: "这里收藏每天的经文与中文反思。点开日期，就是那一天的一小页。",
       listLabel: "每日反思列表",
       dailyPages: "每日一页",
+      latest: "最新一篇",
+      indexTitle: "目录索引",
+      indexCopy: "按日期或圣经章节，快速找到想读的那一天。",
+      searchLabel: "搜索",
+      searchPlaceholder: "搜索标题、经文或日期…",
+      bookLabel: "书卷",
+      allBooks: "全部书卷",
+      sortLabel: "排序",
+      oldestFirst: "从第一天开始",
+      newestFirst: "最新优先",
+      noResults: "没有找到符合的日期，换个关键词试试。",
+      resultCount: function (count) { return "共 " + count + " 天"; },
+      dayNumber: function (number) { return "第 " + number + " 天"; },
       dayCount: function (count) { return count + " 天"; },
       empty: "还没有内容，第一篇很快就来。",
       readPage: "阅读今天这一页",
@@ -58,6 +71,19 @@
       heroCopy: "A home for each day's Scripture and reflection. Open a date to read that day's page.",
       listLabel: "Daily reflections",
       dailyPages: "Daily Pages",
+      latest: "Latest Entry",
+      indexTitle: "Index",
+      indexCopy: "Find the day you want to read by date or by Bible passage.",
+      searchLabel: "Search",
+      searchPlaceholder: "Search title, passage, or date…",
+      bookLabel: "Book",
+      allBooks: "All books",
+      sortLabel: "Sort",
+      oldestFirst: "Oldest first",
+      newestFirst: "Newest first",
+      noResults: "No days match — try a different search.",
+      resultCount: function (count) { return count + (count === 1 ? " day" : " days"); },
+      dayNumber: function (number) { return "Day " + number; },
       dayCount: function (count) { return count + (count === 1 ? " day" : " days"); },
       empty: "Nothing here yet — the first entry is coming soon.",
       readPage: "Read this day",
@@ -136,23 +162,179 @@
     return text.length > limit ? text.slice(0, limit) + "…" : text;
   }
 
+  // ---- Index (search / filter / sort across all days) ----
+  var indexQuery = "";
+  var indexBook = "";
+  var indexSort = "oldest";
+  try {
+    var savedSort = window.localStorage.getItem("daily-bible-index-sort");
+    if (savedSort === "oldest" || savedSort === "newest") indexSort = savedSort;
+  } catch (error) {}
+
+  // Day numbers count from the very first entry, whatever the sort order.
+  var dayNumbers = {};
+  entries.slice().reverse().forEach(function (entry, i) {
+    dayNumbers[entry.date] = i + 1;
+  });
+
+  function bookKey(entry) {
+    if (entry.bookEn) return entry.bookEn;
+    return String(entry.verseSearch || entry.verseReference || "")
+      .replace(/\s+\d+(:\d+.*)?$/, "")
+      .trim();
+  }
+
+  function bookLabel(entry) {
+    if (isEnglish()) return bookKey(entry);
+    if (entry.bookZh) return entry.bookZh;
+    return String(entry.verseReference || "")
+      .replace(/第[0-9一二三四五六七八九十百]+章.*$/, "")
+      .replace(/\s*\d+(:\d+.*)?$/, "")
+      .trim();
+  }
+
+  function bookOptions() {
+    var seen = {};
+    var options = [];
+    entries.slice().reverse().forEach(function (entry) {
+      var key = bookKey(entry);
+      if (key && !seen[key]) {
+        seen[key] = true;
+        options.push({ key: key, label: bookLabel(entry) });
+      }
+    });
+    return options;
+  }
+
+  function matchesIndex(entry) {
+    if (indexBook && bookKey(entry) !== indexBook) return false;
+    var query = indexQuery.trim().toLowerCase();
+    if (!query) return true;
+    var haystack = [
+      entry.date,
+      entry.title,
+      entry.titleEn,
+      entry.verseReference,
+      entry.verseReferenceEn,
+      entry.verseSearch,
+      bookKey(entry),
+      bookLabel(entry),
+      (entry.reflection || []).join(" "),
+      (entry.reflectionEn || []).join(" ")
+    ].join(" ").toLowerCase();
+    return query.split(/\s+/).every(function (word) {
+      if (/^\d+$/.test(word)) {
+        // Match chapter/day numbers as whole numbers, so "6" finds
+        // "Revelation 6" / "第6章" but not the year 2026.
+        return new RegExp("(^|[^0-9])" + word + "([^0-9]|$)").test(haystack);
+      }
+      return haystack.indexOf(word) !== -1;
+    });
+  }
+
+  function formatMonth(dateString) {
+    var parts = dateString.split("-").map(Number);
+    var date = new Date(parts[0], parts[1] - 1, 1);
+    return new Intl.DateTimeFormat(isEnglish() ? "en-US" : "zh-Hans", {
+      year: "numeric",
+      month: "long"
+    }).format(date);
+  }
+
+  function formatShortDate(dateString) {
+    var parts = dateString.split("-").map(Number);
+    var date = new Date(parts[0], parts[1] - 1, parts[2]);
+    return new Intl.DateTimeFormat(isEnglish() ? "en-US" : "zh-Hans", {
+      month: "short",
+      day: "numeric",
+      weekday: "short"
+    }).format(date);
+  }
+
+  function indexListHtml() {
+    var s = t();
+    var filtered = entries.filter(matchesIndex);
+    if (indexSort === "oldest") filtered = filtered.slice().reverse();
+    if (!filtered.length) {
+      return { count: 0, html: '<p class="empty">' + s.noResults + "</p>" };
+    }
+    var html = "";
+    var currentMonth = "";
+    filtered.forEach(function (entry) {
+      var month = entry.date.slice(0, 7);
+      if (month !== currentMonth) {
+        if (currentMonth) html += "</div>";
+        currentMonth = month;
+        html += '<h3 class="index-month">' + escapeHtml(formatMonth(entry.date)) + '</h3><div class="index-list">';
+      }
+      html += [
+        '<a class="index-row" href="#/' + escapeHtml(entry.date) + '">',
+        '  <span class="index-day">' + s.dayNumber(dayNumbers[entry.date]) + "</span>",
+        '  <span class="index-main"><strong>' + escapeHtml(entryTitle(entry)) + "</strong>",
+        '  <small>' + escapeHtml(formatShortDate(entry.date)) + " · " + escapeHtml(entry.date) + "</small></span>",
+        '  <span class="index-verse">' + escapeHtml(entryVerseReference(entry)) + "</span>",
+        "</a>"
+      ].join("");
+    });
+    html += "</div>";
+    return { count: filtered.length, html: html };
+  }
+
+  function updateIndexList() {
+    var result = indexListHtml();
+    var container = document.getElementById("index-results");
+    var count = document.getElementById("index-count");
+    if (container) container.innerHTML = result.html;
+    if (count) count.textContent = t().resultCount(result.count);
+  }
+
   function renderHome() {
     var s = t();
     document.title = s.homeTitle;
-    var cards = entries.map(function (entry) {
-      return [
-        '<article class="day-card">',
-        '  <p class="date">' + escapeHtml(formatDate(entry.date)) + "</p>",
-        '  <h2><a href="#/' + escapeHtml(entry.date) + '">' + escapeHtml(entryTitle(entry)) + "</a></h2>",
-        '  <p class="verse-reference">' + escapeHtml(entryVerseReference(entry)) + "</p>",
-        '  <p class="excerpt">' + escapeHtml(excerpt(entry)) + "</p>",
-        '  <div class="card-actions">',
-        '    <a class="button" href="#/' + escapeHtml(entry.date) + '">' + s.readPage + "</a>",
-        '    <a class="text-link" href="' + verseUrl(entry) + '" target="_blank" rel="noopener">' + s.originalVerse + "</a>",
-        "  </div>",
-        "</article>"
-      ].join("");
-    }).join("");
+
+    var latest = entries[0];
+    var latestCard = latest ? [
+      '<section aria-label="' + s.latest + '">',
+      '  <div class="section-heading"><h2>' + s.latest + "</h2><span>" + s.dayCount(entries.length) + "</span></div>",
+      '  <article class="day-card latest-card">',
+      '    <p class="date">' + escapeHtml(formatDate(latest.date)) + " · " + s.dayNumber(dayNumbers[latest.date]) + "</p>",
+      '    <h2><a href="#/' + escapeHtml(latest.date) + '">' + escapeHtml(entryTitle(latest)) + "</a></h2>",
+      '    <p class="verse-reference">' + escapeHtml(entryVerseReference(latest)) + "</p>",
+      '    <p class="excerpt">' + escapeHtml(excerpt(latest)) + "</p>",
+      '    <div class="card-actions">',
+      '      <a class="button" href="#/' + escapeHtml(latest.date) + '">' + s.readPage + "</a>",
+      '      <a class="text-link" href="' + verseUrl(latest) + '" target="_blank" rel="noopener">' + s.originalVerse + "</a>",
+      "    </div>",
+      "  </article>",
+      "</section>"
+    ].join("") : '<p class="empty">' + s.empty + "</p>";
+
+    var bookOpts = ['<option value="">' + s.allBooks + "</option>"].concat(
+      bookOptions().map(function (option) {
+        return '<option value="' + escapeHtml(option.key) + '"' +
+          (option.key === indexBook ? " selected" : "") + ">" +
+          escapeHtml(option.label) + "</option>";
+      })
+    ).join("");
+
+    var indexSection = [
+      '<section class="index-section" aria-label="' + s.indexTitle + '">',
+      '  <div class="section-heading"><h2>' + s.indexTitle + '</h2><span id="index-count"></span></div>',
+      '  <p class="index-copy">' + s.indexCopy + "</p>",
+      '  <div class="index-controls">',
+      '    <label class="index-field index-search"><span>' + s.searchLabel + "</span>",
+      '      <input id="index-query" type="search" placeholder="' + s.searchPlaceholder + '" value="' + escapeHtml(indexQuery) + '"></label>',
+      '    <label class="index-field"><span>' + s.bookLabel + "</span>",
+      '      <select id="index-book">' + bookOpts + "</select></label>",
+      '    <label class="index-field"><span>' + s.sortLabel + "</span>",
+      '      <select id="index-sort">',
+      '        <option value="oldest"' + (indexSort === "oldest" ? " selected" : "") + ">" + s.oldestFirst + "</option>",
+      '        <option value="newest"' + (indexSort === "newest" ? " selected" : "") + ">" + s.newestFirst + "</option>",
+      "      </select></label>",
+      "  </div>",
+      '  <div id="index-results"></div>',
+      "</section>"
+    ].join("");
 
     app.innerHTML = [
       '<section class="hero">',
@@ -160,11 +342,33 @@
       "  <h1>" + s.heroTitle + "</h1>",
       '  <p class="hero-copy">' + s.heroCopy + "</p>",
       "</section>",
-      '<section aria-label="' + s.listLabel + '">',
-      '  <div class="section-heading"><h2>' + s.dailyPages + "</h2><span>" + s.dayCount(entries.length) + "</span></div>",
-      '  <div class="day-grid">' + (cards || '<p class="empty">' + s.empty + "</p>") + "</div>",
-      "</section>"
+      indexSection,
+      latestCard
     ].join("");
+
+    var queryInput = document.getElementById("index-query");
+    var bookSelect = document.getElementById("index-book");
+    var sortSelect = document.getElementById("index-sort");
+    if (queryInput) {
+      queryInput.addEventListener("input", function () {
+        indexQuery = queryInput.value;
+        updateIndexList();
+      });
+    }
+    if (bookSelect) {
+      bookSelect.addEventListener("change", function () {
+        indexBook = bookSelect.value;
+        updateIndexList();
+      });
+    }
+    if (sortSelect) {
+      sortSelect.addEventListener("change", function () {
+        indexSort = sortSelect.value;
+        try { window.localStorage.setItem("daily-bible-index-sort", indexSort); } catch (error) {}
+        updateIndexList();
+      });
+    }
+    updateIndexList();
   }
 
   function renderDay(date) {
