@@ -2328,23 +2328,6 @@ window.DAILY_ENTRIES = [
     "prayer": ""
   },
   {
-    "date": "2026-06-07",
-    "title": "将忧虑交给神",
-    "titleEn": "Giving Our Worries to God",
-    "verseReference": "诗篇127:1-2",
-    "verseSearch": "Psalm 127:1-2",
-    "verseVersion": "CUVMPS",
-    "reflection": [
-      "“若不是耶和华建造房屋， 建造的人就枉然劳力； 若不是耶和华看守城池， 看守的人就枉然警醒。 你们清晨早起，夜晚安歇， 吃劳碌得来的饭，本是枉然； 惟有耶和华所亲爱的，必叫他安然睡觉。”\n‭‭诗篇‬ ‭127‬:‭1‬-‭2‬ ‭CUNPSS-神‬‬",
-      "诗篇127篇提醒我们，当我们试图独自承担生命中的重担时，忧虑和疲惫便随之而来。真正的平安来自于相信神会建造、供应并看顾我们生命中最重要的一切。 当我们将忧虑交托给祂时，就能安然休息，因为祂必为祂所爱的人成就美好的旨意。🙏"
-    ],
-    "reflectionEn": [
-      "“Unless the LORD builds the house, the builders labor in vain. Unless the LORD watches over the city, the guards stand watch in vain. In vain you rise early and stay up late, toiling for food to eat— for he grants sleep to those he loves.”\nPsalm 127:1-2",
-      "Psalm 127 reminds us that when we try to bear life's burdens alone, worry and weariness follow. True peace comes from believing that God will build, provide for, and watch over everything most important in our lives. When we entrust our worries to Him, we can rest peacefully, because He will surely accomplish His good will for those He loves. 🙏"
-    ],
-    "prayer": ""
-  },
-  {
     "date": "2026-06-05",
     "title": "主与我们同在",
     "titleEn": "The Lord Is with Us",
@@ -2724,25 +2707,6 @@ window.DAILY_ENTRIES = [
     "titleEn": "Boldly Witnessing for the Lord",
     "verseReference": "使徒行传第4章",
     "verseSearch": "Acts 4",
-    "verseVersion": "CUVMPS"
-  },
-  {
-    "date": "2026-05-10",
-    "prayer": "",
-    "reflection": [
-      "“儿女是耶和华所赐的产业； 所怀的胎是他所给的赏赐。”\n‭‭诗篇‬ ‭127‬:‭3‬ ‭CUNPSS-神‬‬",
-      "母亲节快乐！🌸\n“儿女是耶和华所赐的产业；所怀的胎是他所给的赏赐。” —— 诗篇127:3",
-      "愿主继续赐给母亲们力量、平安与喜乐，在照顾家庭和儿女的道路上，天天经历神的恩典与同在。🙏"
-    ],
-    "reflectionEn": [
-      "\"Children are a heritage from the LORD, offspring a reward from him.\"\nPsalm 127:3 CUNPSS-God",
-      "Happy Mother's Day! 🌸\n\"Children are a heritage from the LORD, offspring a reward from him.\" — Psalm 127:3",
-      "May the Lord continue to give mothers strength, peace, and joy, so that on the road of caring for their families and children, they may experience God's grace and presence every day. 🙏"
-    ],
-    "title": "母亲节快乐",
-    "titleEn": "Happy Mother's Day",
-    "verseReference": "诗篇127:3",
-    "verseSearch": "Psalm 127:3",
     "verseVersion": "CUVMPS"
   },
   {
