@@ -1,6 +1,7 @@
 // 每日反思资料
 // 新增一天时，复制下面一整段 { ... }，改日期、标题、经文和反思即可。
-// reflection 可以放一段或多段中文文字；reflectionEn 是英文翻译；prayer 是可选的祷告。
+// reflection 可以放一段或多段中文文字；titleEn / reflectionEn / prayerEn 是英文版，
+// 读者在页面顶部切换语言时，整个网站会换成简体中文或英文。
 window.DAILY_ENTRIES = [
   {
     date: "2026-12-08",

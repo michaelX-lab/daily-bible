@@ -12,30 +12,38 @@
     <a class="brand" href="#/">
       <span class="brand-mark" aria-hidden="true">✦</span>
       <span>
-        <strong>每日读经</strong>
-        <small>Daily Bible Study</small>
+        <strong data-i18n="brandTitle">每日读经</strong>
+        <small data-i18n="brandSubtitle">每日圣经研读</small>
       </span>
     </a>
 
-    <div class="theme-picker" aria-label="选择颜色主题">
-      <span class="theme-label">主题</span>
-      <button type="button" class="theme-button" data-set-theme="dawn" aria-pressed="false">
-        <span class="swatches" aria-hidden="true"><i></i><i></i><i></i></span>晨光
-      </button>
-      <button type="button" class="theme-button" data-set-theme="ocean" aria-pressed="true">
-        <span class="swatches" aria-hidden="true"><i></i><i></i><i></i></span>海蓝
-      </button>
-      <button type="button" class="theme-button" data-set-theme="plum" aria-pressed="false">
-        <span class="swatches" aria-hidden="true"><i></i><i></i><i></i></span>暮紫
-      </button>
+    <div class="header-controls">
+      <div class="language-picker" role="group" aria-label="选择语言">
+        <span class="theme-label" data-i18n="language">语言</span>
+        <button type="button" class="language-button" data-set-language="zh" aria-pressed="true">中文</button>
+        <button type="button" class="language-button" data-set-language="en" aria-pressed="false">English</button>
+      </div>
+
+      <div class="theme-picker" aria-label="选择颜色主题">
+        <span class="theme-label" data-i18n="theme">主题</span>
+        <button type="button" class="theme-button" data-set-theme="dawn" aria-pressed="false">
+          <span class="swatches" aria-hidden="true"><i></i><i></i><i></i></span><span data-theme-name="dawn">晨光</span>
+        </button>
+        <button type="button" class="theme-button" data-set-theme="ocean" aria-pressed="true">
+          <span class="swatches" aria-hidden="true"><i></i><i></i><i></i></span><span data-theme-name="ocean">海蓝</span>
+        </button>
+        <button type="button" class="theme-button" data-set-theme="plum" aria-pressed="false">
+          <span class="swatches" aria-hidden="true"><i></i><i></i><i></i></span><span data-theme-name="plum">暮紫</span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="app" class="page" tabindex="-1"></main>
 
   <footer class="site-footer">
-    <p>每天一小页，慢慢读，静静想。</p>
-    <p class="footer-note">经文链接至 BibleGateway《现代标点和合本》。</p>
+    <p data-i18n="footer1">每天一小页，慢慢读，静静想。</p>
+    <p class="footer-note" data-i18n="footer2">经文链接至 BibleGateway《现代标点和合本》。</p>
   </footer>
 
   <script src="entries.js"></script>
