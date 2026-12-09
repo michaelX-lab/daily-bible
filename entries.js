@@ -4420,5 +4420,22 @@ window.DAILY_ENTRIES = [
       "God is faithful, and what He has promised will surely come to pass. Even when events unfold beyond our understanding, He is still in control of all things. Facing an unexpected situation, Joseph did not act on his own judgment, but obeyed the angel's instruction and courageously took up the responsibility God entrusted to him. This also encourages us, when we face uncertainty and challenges in life, to learn to trust God's leading and obey His word by faith. More importantly, the birth of Jesus is not only a historical event, but the grace of God taking the initiative to enter human life and bring redemption. Whatever circumstances we go through, we can be certain of this: God has not left us; He is always with us."
     ],
     "prayer": ""
-  }
+  },
+{
+  "date": "2026-12-09",
+  "title": "永恒的盼望",
+  "titleEn": "Eternal Hope",
+  "verseReference": "启示录第7章",
+  "verseSearch": "Revelation 7",
+  "verseVersion": "CUVMPS",
+  "reflection": [
+    "启示录第7章描绘了两个重要的异象。首先，神的仆人额上受了印记，表明他们属于神，受到祂的看顾和保守。接着，约翰看见一大群人，来自各国、各族、各民、各方，站在宝座和羔羊面前，身穿白衣，手拿棕树枝，向神和羔羊献上赞美。这让我们看见，神的救恩不局限于某一个民族或群体，而是临到万国万民。无论信徒在世上经历怎样的患难，最终都要在神面前得着永恒的安慰与平安。",
+    "基督徒的盼望不在于今生永远没有苦难，而在于神始终掌管我们的生命，并且已经为属祂的人预备了永恒的归宿。那些从大患难中出来的人，因羔羊的宝血得以洁净，最终不再饥、不再渴，也不再受痛苦；神要亲自擦去他们一切的眼泪。这给我们极大的安慰。当我们面对疾病、压力、失去或生活中的不确定性时，可以坚定地信靠神，继续持守信心，并以感恩和敬拜回应祂的恩典。"
+  ],
+  "reflectionEn": [
+    "Revelation chapter 7 depicts two important visions. First, God's servants are sealed on their foreheads, showing that they belong to God and are under His care and protection. Then John sees a great multitude from every nation, tribe, people and language, standing before the throne and before the Lamb, wearing white robes and holding palm branches in their hands, offering praise to God and to the Lamb. This lets us see that God's salvation is not limited to any one nation or group, but comes to all nations and all peoples. No matter what tribulation believers experience in this world, in the end they will receive eternal comfort and peace before God.",
+    "The Christian's hope does not lie in never having suffering in this life, but in the fact that God always reigns over our lives and has already prepared an eternal home for those who belong to Him. Those who come out of the great tribulation, cleansed by the precious blood of the Lamb, will in the end hunger no more, thirst no more, and suffer no more; God Himself will wipe away every tear from their eyes. This gives us great comfort. When we face illness, pressure, loss, or the uncertainties of life, we can trust firmly in God, continue to hold fast to our faith, and respond to His grace with gratitude and worship."
+  ],
+  "prayer": ""
+}
 ];
