@@ -3346,25 +3346,6 @@ window.DAILY_ENTRIES = [
     "verseVersion": "CUVMPS"
   },
   {
-    "date": "2026-03-29",
-    "prayer": "",
-    "reflection": [
-      "棕枝主日让我们看见耶稣荣耀进入耶路撒冷的场景，众人高声欢呼，迎接祂为王。然而，人们所期待的是一位政治上的拯救者，而神的计划却远超人的想象。正如以赛亚书55:8所说：“我的意念非同你们的意念，我的道路非同你们的道路。”",
-      "我们常常盼望神按照我们的方式行事——快速得胜、环境立刻改变。但棕枝主日提醒我们，神的道路是谦卑与舍己，荣耀的君王走向的是十字架。然而，正是借着十字架，带来了真正的救恩与复活的盼望。",
-      "当我们不明白祂的带领或时间时，仍然相信祂的意念更高、祂的道路更美。棕枝主日不仅是欢呼耶稣为王，更是呼召我们降服于祂，信靠祂那超越我们理解、却满有慈爱的计划。"
-    ],
-    "reflectionEn": [
-      "Palm Sunday lets us see the scene of Jesus entering Jerusalem in glory, with the crowds shouting loudly and welcoming Him as King. Yet what people expected was a political savior, while God's plan far exceeds human imagination. As Isaiah 55:8 says: 'My thoughts are not your thoughts, neither are your ways my ways.'",
-      "We often hope that God will act in our way—quick victory and immediate change in our circumstances. But Palm Sunday reminds us that God's way is humility and self-giving; the glorious King walks toward the cross. Yet it is precisely through the cross that true salvation and the hope of resurrection have come.",
-      "When we do not understand His leading or His timing, we still believe that His thoughts are higher and His ways are more beautiful. Palm Sunday is not only cheering Jesus as King, but also a call for us to surrender to Him and trust His plan, which surpasses our understanding yet is full of lovingkindness."
-    ],
-    "title": "棕枝主日",
-    "titleEn": "Palm Sunday",
-    "verseReference": "以赛亚书55:8",
-    "verseSearch": "Isaiah 55:8",
-    "verseVersion": "CUVMPS"
-  },
-  {
     "date": "2026-03-27",
     "prayer": "",
     "reflection": [
