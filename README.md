@@ -1,4 +1,4 @@
-# 每日读经 · Daily Bible Study
+# 新约每日读经 · New Testament Daily Bible Study
 
 一个简单的每日读经网站：每天一小页，包含经文出处、连到 BibleGateway 原文经文的链接，以及中文反思。
 

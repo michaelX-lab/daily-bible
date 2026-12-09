@@ -8,7 +8,7 @@
     zh: {
       htmlLang: "zh-Hans",
       metaDescription: "每日圣经研读与中文反思",
-      brandTitle: "每日读经",
+      brandTitle: "新约每日读经",
       brandSubtitle: "每日圣经研读",
       language: "语言",
       languageLabel: "选择语言",
@@ -17,8 +17,8 @@
       themes: { dawn: "晨光", ocean: "海蓝", plum: "暮紫" },
       footer1: "每天一小页，慢慢读，静静想。",
       footer2: "经文链接至 BibleGateway《现代标点和合本》。",
-      homeTitle: "每日读经 · Daily Bible Study",
-      eyebrow: "DAILY BIBLE STUDY",
+      homeTitle: "新约每日读经 · New Testament Daily Bible Study",
+      eyebrow: "NEW TESTAMENT DAILY BIBLE STUDY",
       heroTitle: "每天读一点，<br>想一点，祷告一点。",
       heroCopy: "这是一套走遍新约的每日读经。这里收藏每天的经文与中文反思。点开日期，就是那一天的一小页。",
       listLabel: "每日反思列表",
@@ -51,12 +51,12 @@
       prevDay: "← 前一天",
       nextDay: "后一天 →",
       navLabel: "前后日期",
-      dayTitleSuffix: " · 每日读经"
+      dayTitleSuffix: " · 新约每日读经"
     },
     en: {
       htmlLang: "en",
       metaDescription: "Daily Bible study and reflections",
-      brandTitle: "Daily Bible Study",
+      brandTitle: "New Testament Daily Bible Study",
       brandSubtitle: "Daily reflections",
       language: "Language",
       languageLabel: "Choose language",
@@ -65,8 +65,8 @@
       themes: { dawn: "Dawn", ocean: "Ocean", plum: "Plum" },
       footer1: "One small page each day — read slowly, reflect quietly.",
       footer2: "Scripture links open the NIV on BibleGateway.",
-      homeTitle: "Daily Bible Study",
-      eyebrow: "每日读经",
+      homeTitle: "New Testament Daily Bible Study",
+      eyebrow: "新约每日读经",
       heroTitle: "Read a little.<br>Reflect a little.<br>Pray a little.",
       heroCopy: "This is a daily Bible reading through the New Testament. Open a date to read that day's Scripture and reflection.",
       listLabel: "Daily reflections",
@@ -99,7 +99,7 @@
       prevDay: "← Previous day",
       nextDay: "Next day →",
       navLabel: "Previous and next days",
-      dayTitleSuffix: " · Daily Bible Study"
+      dayTitleSuffix: " · New Testament Daily Bible Study"
     }
   };
 
