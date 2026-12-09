@@ -375,43 +375,5 @@ a { color: inherit; }
 }
 
 .button { border: none; font: inherit; cursor: pointer; }
-.button-secondary {
-  background: var(--surface-soft);
-  color: var(--accent-strong);
-  border: 1px solid var(--border);
-}
-.button-secondary:hover { background: var(--accent-soft); }
 .latest-card { margin-bottom: 48px; }
-.read-bar { margin: -8px 0 28px; }
 
-.music-bar {
-  position: fixed;
-  left: 50%;
-  transform: translateX(-50%);
-  bottom: 14px;
-  width: min(560px, calc(100% - 24px));
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  box-shadow: var(--shadow);
-  padding: 10px 14px;
-  z-index: 50;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  font-size: 0.9rem;
-  color: var(--muted);
-}
-.music-stop {
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--surface-soft);
-  color: var(--accent-strong);
-  font: inherit;
-  font-size: 0.85rem;
-  font-weight: 700;
-  padding: 5px 12px;
-  cursor: pointer;
-  white-space: nowrap;
-}

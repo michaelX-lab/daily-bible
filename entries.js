@@ -4445,25 +4445,6 @@ window.DAILY_ENTRIES = [
     "verseVersion": "CUVMPS"
   },
   {
-    "date": "2026-01-04",
-    "prayer": "",
-    "reflection": [
-      "“你们想百合花怎么长起来……”\n——路加福音 12:27（ESV）",
-      "耶稣谈到美丽的创造，并且祂清楚地看见这美真正的来源：那是神的创造。路加福音第 12 章中那句常被引用的话——“你们想百合花怎么长起来”（27 节）——并不是否认我们生命中真实存在的苦难。相反，它是在尊重我们所经历的巨大悲伤，并为这些残酷的现实提供一种医治的良方。让我们停下来，思想百合花、乌鸦（24 节），或清晨的日出。基督教导我们说：“神既这样给田野的草穿戴……何况你们呢？”（28 节）",
-      "当我们面对悲伤与失落时，世界的眼光往往显得不足。耶稣鼓励我们仰望那位创造我们的神——祂托住祂大胆而奇妙的创造，也深深地眷顾着我们。"
-    ],
-    "reflectionEn": [
-      "“Consider the lilies, how they grow…”\n— Luke 12:27 (ESV)",
-      "Jesus speaks of beautiful creation, and He clearly sees the true source of this beauty: it is God’s creation. That often-quoted saying in Luke 12—“Consider how the lilies grow” (verse 27)—does not deny the suffering that truly exists in our lives. On the contrary, it honors the immense sorrow we experience and offers a healing remedy for these harsh realities. Let us pause and consider the lilies, the ravens (verse 24), or the sunrise in the early morning. Christ teaches us, saying, “If God so clothes the grass of the field… how much more will He clothe you?” (verse 28)",
-      "When we face sorrow and loss, the world’s perspective often proves inadequate. Jesus encourages us to look up to God, who created us—He sustains His bold and wonderful creation, and He also deeply cares for us."
-    ],
-    "title": "神美丽的创造",
-    "titleEn": "God’s Beautiful Creation",
-    "verseReference": "路加福音12:27",
-    "verseSearch": "Luke 12:27",
-    "verseVersion": "CUVMPS"
-  },
-  {
     "date": "2026-01-02",
     "prayer": "",
     "reflection": [
