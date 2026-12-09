@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dawn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="每日聖經研讀與中文反思">
+  <title>每日讀經 · Daily Bible Study</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>
+        <strong>每日讀經</strong>
+        <small>Daily Bible Study</small>
+      </span>
+    </a>
+
+    <div class="theme-picker" aria-label="選擇顏色主題">
+      <span class="theme-label">主題</span>
+      <button type="button" class="theme-button" data-set-theme="dawn" aria-pressed="true">
+        <span class="swatches" aria-hidden="true"><i></i><i></i><i></i></span>晨光
+      </button>
+      <button type="button" class="theme-button" data-set-theme="ocean" aria-pressed="false">
+        <span class="swatches" aria-hidden="true"><i></i><i></i><i></i></span>海藍
+      </button>
+      <button type="button" class="theme-button" data-set-theme="plum" aria-pressed="false">
+        <span class="swatches" aria-hidden="true"><i></i><i></i><i></i></span>暮紫
+      </button>
+    </div>
+  </header>
+
+  <main id="app" class="page" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <p>每天一小頁，慢慢讀，靜靜想。</p>
+    <p class="footer-note">經文連結至 BibleGateway《現代標點和合本》。</p>
+  </footer>
+
+  <script src="entries.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
