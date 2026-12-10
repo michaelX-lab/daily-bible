@@ -4437,5 +4437,22 @@ window.DAILY_ENTRIES = [
     "The Christian's hope does not lie in never having suffering in this life, but in the fact that God always reigns over our lives and has already prepared an eternal home for those who belong to Him. Those who come out of the great tribulation, cleansed by the precious blood of the Lamb, will in the end hunger no more, thirst no more, and suffer no more; God Himself will wipe away every tear from their eyes. This gives us great comfort. When we face illness, pressure, loss, or the uncertainties of life, we can trust firmly in God, continue to hold fast to our faith, and respond to His grace with gratitude and worship."
   ],
   "prayer": ""
+},
+{
+  "date": "2026-12-10",
+  "title": "神的审判",
+  "titleEn": "God's Judgment",
+  "verseReference": "启示录第8章",
+  "verseSearch": "Revelation 8",
+  "verseVersion": "CUVMPS",
+  "reflection": [
+    "启示录第8章描绘羔羊揭开第七印，天上寂静约有二刻，随后七位天使预备吹响七枝号。随着前四枝号吹响，地、海、江河和天上的日月星辰都受到不同程度的灾害，显明神对罪恶的审判逐步展开。这些景象提醒我们，受造的世界并非永恒，人类也无法靠自己的力量掌控一切。神是创造天地的主，也是公义的审判者，祂的权柄超越一切。",
+    "本章特别值得我们留意的是，众圣徒的祷告如同香升到神面前（启8:3–4）。这让我们看见，神看重祂儿女的祷告，即使世界充满动荡，信徒的祈求也没有被忽略。祷告不仅是我们向神表达需要，更是承认祂的主权、寻求祂的旨意，并在不确定的环境中继续信靠祂。面对世界的苦难和个人生命中的挑战，我们不应被恐惧支配，而应当更加警醒，持守信仰，常常祷告，并以敬虔的生命回应神的恩典。"
+  ],
+  "reflectionEn": [
+    "Revelation chapter 8 depicts the Lamb opening the seventh seal, and there is silence in heaven for about half an hour; then the seven angels prepare to sound the seven trumpets. As the first four trumpets sound, the earth, the sea, the rivers, and the sun, moon and stars in the sky are all struck by disasters of varying degrees, showing that God's judgment on sin is unfolding step by step. These scenes remind us that the created world is not eternal, and that human beings cannot control everything by their own strength. God is the Lord who created heaven and earth, and He is also the righteous Judge; His authority surpasses all things.",
+    "What especially deserves our attention in this chapter is that the prayers of all the saints rise like incense before God (Revelation 8:3–4). This lets us see that God values the prayers of His children; even though the world is full of turmoil, the petitions of believers are not overlooked. Prayer is not only our expressing our needs to God, but also acknowledging His sovereignty, seeking His will, and continuing to trust Him in uncertain circumstances. Facing the suffering of the world and the challenges in our personal lives, we should not be ruled by fear, but should be all the more watchful, hold fast to our faith, pray continually, and respond to God's grace with godly lives."
+  ],
+  "prayer": ""
 }
 ];
