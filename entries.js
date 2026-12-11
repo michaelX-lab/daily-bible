@@ -4454,5 +4454,24 @@ window.DAILY_ENTRIES = [
     "What especially deserves our attention in this chapter is that the prayers of all the saints rise like incense before God (Revelation 8:3–4). This lets us see that God values the prayers of His children; even though the world is full of turmoil, the petitions of believers are not overlooked. Prayer is not only our expressing our needs to God, but also acknowledging His sovereignty, seeking His will, and continuing to trust Him in uncertain circumstances. Facing the suffering of the world and the challenges in our personal lives, we should not be ruled by fear, but should be all the more watchful, hold fast to our faith, pray continually, and respond to God's grace with godly lives."
   ],
   "prayer": ""
+},
+{
+  "date": "2026-12-11",
+  "title": "真正的悔改",
+  "titleEn": "True Repentance",
+  "verseReference": "启示录第9章",
+  "verseSearch": "Revelation 9",
+  "verseVersion": "CUVMPS",
+  "reflection": [
+    "启示录第9章记载第五号和第六号吹响后所发生的异象，蝗虫和四位使者带来极大的灾难，象征神对罪恶的审判逐步临到世上。然而，令人深思的是，尽管人们经历了痛苦和灾难，却仍然不肯悔改，继续敬拜偶像，也不愿离开杀戮、邪术、淫乱和偷窃等罪恶。这让我们看见，人最大的危险不只是外在的苦难，更是内心刚硬，不愿承认自己的罪，也不愿转向神。",
+    "神的审判不仅显明祂的公义，也呼唤人及时悔改。我们不应只在遭遇困难时寻求神，更应当在平常的生活中省察自己的内心，远离偶像和一切取代神地位的事物。今天的偶像不一定是有形的雕像，也可能是金钱、权力、成就或个人欲望。当这些事物成为生命的中心，我们就容易渐渐远离神。",
+    "真正的悔改不只是为苦难感到难过，更是愿意转离罪恶、归向神。让我们保持一颗柔软受教的心，以神为生命的中心，忠心跟随基督。"
+  ],
+  "reflectionEn": [
+    "Revelation chapter 9 records the visions that take place after the fifth and sixth trumpets sound: locusts and four angels bring great disasters, symbolizing God's judgment on sin gradually coming upon the world. Yet what makes us reflect deeply is that even though people experience pain and disaster, they still refuse to repent; they continue to worship idols and are unwilling to turn away from sins such as murder, sorcery, sexual immorality, and theft. This lets us see that humanity's greatest danger is not only outward suffering, but a hardened heart that is unwilling to admit its own sin and unwilling to turn to God.",
+    "God's judgment not only reveals His righteousness, but also calls people to repent in time. We should not seek God only when we encounter difficulties; even more, we should examine our own hearts in everyday life and stay away from idols and everything that takes God's place. Today's idols are not necessarily physical statues; they may also be money, power, achievement, or personal desire. When these things become the center of our lives, we easily drift gradually away from God.",
+    "True repentance is not only feeling sorry because of suffering, but being willing to turn away from sin and return to God. Let us keep a soft and teachable heart, make God the center of our lives, and faithfully follow Christ."
+  ],
+  "prayer": ""
 }
 ];
