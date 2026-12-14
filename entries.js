@@ -4473,5 +4473,24 @@ window.DAILY_ENTRIES = [
     "True repentance is not only feeling sorry because of suffering, but being willing to turn away from sin and return to God. Let us keep a soft and teachable heart, make God the center of our lives, and faithfully follow Christ."
   ],
   "prayer": ""
+},
+{
+  "date": "2026-12-14",
+  "title": "神的奥秘",
+  "titleEn": "The Mystery of God",
+  "verseReference": "启示录第10章",
+  "verseSearch": "Revelation 10",
+  "verseVersion": "CUVMPS",
+  "reflection": [
+    "启示录第10章记载了一位大力的天使降临，手中拿着展开的小书卷，并宣告神的奥秘必定成就。天使吩咐约翰吃下小书卷，入口时甜如蜜，吃进肚子后却感到发苦。",
+    "小书卷的甜，象征神的话语宝贵，能够带给我们生命、安慰和盼望；苦，则提醒我们，传扬真理并不总是容易的，也意味着要面对罪恶、审判和人的抗拒。约翰吃下书卷后，被吩咐继续向多民、多国、多方、多王说预言。这说明领受神的话语不只是为了自己得益处，也承担着传扬真理的使命。",
+    "神的计划必定成就，虽然我们不一定完全明白祂的时间和安排，但可以相信祂的权柄和信实。面对世界的变化和不确定性，我们要继续读经、领受神的话语，并勇敢地活出和见证真理。"
+  ],
+  "reflectionEn": [
+    "Revelation chapter 10 records a mighty angel coming down, holding in his hand a little scroll that lay open, and declaring that the mystery of God will surely be accomplished. The angel told John to eat the little scroll; it was as sweet as honey in his mouth, but after he ate it, his stomach felt bitter.",
+    "The sweetness of the little scroll symbolizes how precious God's word is, able to bring us life, comfort, and hope; the bitterness reminds us that proclaiming the truth is not always easy, and that it also means facing sin, judgment, and people's resistance. After John ate the scroll, he was told to prophesy again about many peoples, nations, languages and kings. This shows that receiving God's word is not only for our own benefit, but also carries with it the mission of proclaiming the truth.",
+    "God's plan will surely be accomplished. Although we may not fully understand His timing and arrangements, we can trust in His authority and faithfulness. Facing the changes and uncertainties of the world, we should continue to read the Bible, receive God's word, and courageously live out and bear witness to the truth."
+  ],
+  "prayer": ""
 }
 ];
