@@ -4528,5 +4528,24 @@ window.DAILY_ENTRIES = [
     "Today, we too will face various forms of spiritual warfare, which may come from the world's temptations, the pressures of our circumstances, or the weakness within our own hearts. But we need not be afraid, because Christ has already overcome, and God will surely keep those who belong to Him."
   ],
   "prayer": ""
+},
+{
+  "date": "2026-12-17",
+  "title": "持守对神的忠心",
+  "titleEn": "Staying Loyal to God",
+  "verseReference": "启示录第13章",
+  "verseSearch": "Revelation 13",
+  "verseVersion": "CUVMPS",
+  "reflection": [
+    "启示录第13章描写了两个兽，一个从海中上来，一个从地中上来。它们代表敌对神的权势和迷惑人的力量，借着权柄、神迹和各种手段，使人敬拜兽、跟随世界的价值观，甚至逼迫不愿妥协的信徒。这提醒我们，属灵争战不只是外在的逼迫，也包括各种试探和迷惑，使我们渐渐远离神。",
+    "本章也提到兽的印记和数字六百六十六，象征那些归属并效忠于敌对神之势力的人。与之相对，神呼召祂的子民在患难中保持忍耐和信心。我们不应只关注这些异象的具体解释，更要思想其中的信息：当世界要求我们妥协信仰、追随错误的价值观时，我们是否仍然愿意忠心跟随基督？",
+    "今天，我们也可能面对来自社会、工作和生活的压力。真正的挑战，是在各种诱惑和迷惑中，仍然把神放在生命的首位，不因环境而放弃真理。"
+  ],
+  "reflectionEn": [
+    "Revelation chapter 13 describes two beasts, one coming out of the sea and the other out of the earth. They represent powers opposed to God and forces that deceive people, using authority, miraculous signs, and various means to make people worship the beast, follow the world's values, and even persecute believers who refuse to compromise. This reminds us that spiritual warfare is not only outward persecution, but also includes all kinds of temptation and deception that gradually draw us away from God.",
+    "This chapter also mentions the mark of the beast and the number 666, symbolizing those who belong to and pledge loyalty to the forces opposed to God. In contrast, God calls His people to maintain patient endurance and faithfulness in the midst of tribulation. We should not focus only on the specific interpretation of these visions, but reflect even more on the message within them: when the world asks us to compromise our faith and follow wrong values, are we still willing to follow Christ faithfully?",
+    "Today, we too may face pressures from society, work, and life. The real challenge is, amid all kinds of temptation and deception, still to put God first in our lives and not abandon the truth because of our circumstances."
+  ],
+  "prayer": ""
 }
 ];
