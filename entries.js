@@ -4492,5 +4492,22 @@ window.DAILY_ENTRIES = [
     "God's plan will surely be accomplished. Although we may not fully understand His timing and arrangements, we can trust in His authority and faithfulness. Facing the changes and uncertainties of the world, we should continue to read the Bible, receive God's word, and courageously live out and bear witness to the truth."
   ],
   "prayer": ""
+},
+{
+  "date": "2026-12-15",
+  "title": "为主作见证",
+  "titleEn": "Bearing Witness for the Lord",
+  "verseReference": "启示录第11章",
+  "verseSearch": "Revelation 11",
+  "verseVersion": "CUVMPS",
+  "reflection": [
+    "启示录第11章记载了两位见证人在地上为神作见证，虽然他们遭受逼迫，甚至被杀害，但神使他们复活，并被接到天上。这让我们看到，跟随神、传扬真理的道路并不总是顺利，但世界的逼迫不能最终胜过神的权柄。神必定保守祂的见证，也必按祂的时间成就祂的计划。",
+    "本章也宣告第七位天使吹号，天上有声音宣告：“世上的国成了我主和主基督的国；祂要作王，直到永永远远。”这提醒我们，尽管世上有罪恶、混乱和苦难，神仍然掌管一切。地上的权势都是暂时的，唯有基督的国度永远长存。"
+  ],
+  "reflectionEn": [
+    "Revelation chapter 11 records two witnesses bearing witness for God on earth. Although they suffered persecution and were even killed, God raised them to life and took them up to heaven. This lets us see that the road of following God and proclaiming the truth is not always smooth, but the world's persecution cannot ultimately overcome God's authority. God will surely preserve His witness, and He will accomplish His plan in His time.",
+    "This chapter also proclaims the seventh angel sounding his trumpet, and voices in heaven declaring: “The kingdom of the world has become the kingdom of our Lord and of his Messiah, and he will reign for ever and ever.” This reminds us that despite the sin, chaos, and suffering in the world, God still rules over everything. Earthly powers are all temporary; only Christ's kingdom endures forever."
+  ],
+  "prayer": ""
 }
 ];
