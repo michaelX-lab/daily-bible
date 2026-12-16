@@ -4509,5 +4509,24 @@ window.DAILY_ENTRIES = [
     "This chapter also proclaims the seventh angel sounding his trumpet, and voices in heaven declaring: “The kingdom of the world has become the kingdom of our Lord and of his Messiah, and he will reign for ever and ever.” This reminds us that despite the sin, chaos, and suffering in the world, God still rules over everything. Earthly powers are all temporary; only Christ's kingdom endures forever."
   ],
   "prayer": ""
+},
+{
+  "date": "2026-12-16",
+  "title": "属灵争战",
+  "titleEn": "Spiritual Warfare",
+  "verseReference": "启示录第12章",
+  "verseSearch": "Revelation 12",
+  "verseVersion": "CUVMPS",
+  "reflection": [
+    "启示录第12章以妇人、孩子和大红龙的异象，描绘了属灵争战的真实。大红龙代表撒但，牠不断抵挡神的计划，并试图攻击属神的子民。然而，神保护祂的百姓，孩子最终被提到神宝座那里。这让我们看到，虽然撒但不断攻击，但牠无法阻止神的救赎计划，基督最终必然得胜。",
+    "经文特别提到，天上的圣徒胜过撒但，是因羔羊的血和自己所见证的道。他们即使面对死亡，也没有放弃对神的忠心。这提醒我们，得胜不是靠自己的能力，而是靠耶稣基督在十字架上所成就的救恩，以及我们对祂坚定不移的信靠。",
+    "今天，我们也会面对各种属灵争战，可能来自世界的诱惑、环境的压力，或内心的软弱。但我们不必惧怕，因为基督已经得胜，神也必保守属祂的人。"
+  ],
+  "reflectionEn": [
+    "Revelation chapter 12, through the vision of the woman, the child, and the great red dragon, depicts the reality of spiritual warfare. The great red dragon represents Satan, who continually opposes God's plan and tries to attack God's people. Yet God protects His people, and the child is finally caught up to God's throne. This lets us see that although Satan keeps attacking, he cannot stop God's plan of salvation, and Christ will ultimately triumph.",
+    "The passage especially mentions that the saints in heaven triumphed over Satan by the blood of the Lamb and by the word of their testimony. Even facing death, they did not give up their loyalty to God. This reminds us that victory does not depend on our own ability, but on the salvation Jesus Christ accomplished on the cross, and on our steadfast trust in Him.",
+    "Today, we too will face various forms of spiritual warfare, which may come from the world's temptations, the pressures of our circumstances, or the weakness within our own hearts. But we need not be afraid, because Christ has already overcome, and God will surely keep those who belong to Him."
+  ],
+  "prayer": ""
 }
 ];
