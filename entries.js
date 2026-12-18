@@ -4547,5 +4547,22 @@ window.DAILY_ENTRIES = [
     "Today, we too may face pressures from society, work, and life. The real challenge is, amid all kinds of temptation and deception, still to put God first in our lives and not abandon the truth because of our circumstances."
   ],
   "prayer": ""
+},
+{
+  "date": "2026-12-18",
+  "title": "跟随羔羊",
+  "titleEn": "Following the Lamb",
+  "verseReference": "启示录第14章",
+  "verseSearch": "Revelation 14",
+  "verseVersion": "CUVMPS",
+  "reflection": [
+    "启示录第14章描写羔羊站在锡安山上，与祂同在的有十四万四千人，他们额上有羔羊和父神的名。这幅景象让我们看到，属神的人属于基督，并且在祂里面得到保护。无论世界如何变化，神都认识属祂的人，祂的子民蒙召忠心跟随羔羊，不随从世界的罪恶和诱惑。",
+    "本章接着宣告三位天使的信息：要敬畏神，将荣耀归给祂；巴比伦终必倾倒；跟随兽的人将面对神的审判。这提醒我们，世上的权势、财富和荣耀都是短暂的，唯有神配得敬拜。经文也特别强调圣徒的忍耐，就是那些遵守神诫命、持守耶稣真道的人。即使面对逼迫和艰难，他们仍然忠心到底。"
+  ],
+  "reflectionEn": [
+    "Revelation chapter 14 depicts the Lamb standing on Mount Zion, and with Him 144,000 people who have the name of the Lamb and of God the Father on their foreheads. This scene lets us see that God's people belong to Christ and are protected in Him. No matter how the world changes, God knows those who belong to Him, and His people are called to follow the Lamb faithfully and not follow the sin and temptation of the world.",
+    "The chapter then proclaims the messages of three angels: fear God and give Him glory; Babylon will finally fall; and those who follow the beast will face God's judgment. This reminds us that earthly power, wealth, and glory are all temporary, and God alone is worthy of worship. The passage also especially emphasizes the patient endurance of the saints — those who keep God's commands and remain faithful to Jesus. Even in the face of persecution and hardship, they remain faithful to the end."
+  ],
+  "prayer": ""
 }
 ];
